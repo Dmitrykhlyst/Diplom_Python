@@ -1,0 +1,11 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+BASE_URL = "https://www.chitai-gorod.ru/"
+API_BASE_URL = "https://web-agr.chitai-gorod.ru/web/api/"
+
+# Настройки авторизации
+TOKEN = "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczovL3VzZXItcmlnaHQiLCJzdWIiOjIzMzkwNzg0LCJpYXQiOjE3NzQ1NDU5MjEsImV4cCI6MTc3NDU0OTUyMSwidHlwZSI6MjAsImp0aSI6IjAxOWQyYjJkLWU0OTUtN2YzYS1hOGQ5LWE0ZDYyZWJhZjY1NiIsInJvbGVzIjoxMH0.T5oOPfug9EFam-OUEKllF8DFWB3-gAxRH_nV4puAPh-Ziax4-DZyAywQNOiTySTdyy13OQH-ph8iaTMGsIJcSt3x-7sTYfxzDVeOxofuBtWyYfY3ba0jvTGJEjj4y3zSaehWtkMs1xpCxigQ9NgDjysLTXzktFsD0yfOUBeqKFCp-3lVJUoXmBXvRcoS6VVq55HrKNgE4wYrsCos5bqARHwHY7ndX_Egw6S7VgHU8WhhcOX9GH-fpCJ5ZFUImNhw4NCE8PtAobbdWamFzT9k30fcHPxcT1PCKwqznlZxq-zYGeChTIynSktA2KoR0aS7Z4Iyc8lrhEZujOQ4ERhgXg"
+USERNAME = os.getenv("USERNAME", "fre.e.d.e.washw.ortha@gmail.com")

@@ -6,14 +6,6 @@ from selenium.webdriver.support import expected_conditions as EC
 from pages.ui_page import MainPage
 
 
-@pytest.fixture()
-def main_page():
-    driver = webdriver.Chrome()
-    page = MainPage(driver)
-    page.open_main_page()
-    yield page
-    driver.quit()
-
 class TestUISearch:
     @pytest.mark.ui
     @pytest.mark.search
